@@ -1,0 +1,30 @@
+# Local config (may contain real DB credentials)
+config.php
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*~
+.idea/
+.vscode/
+*.code-workspace
+
+# Logs and temp
+*.log
+*.tmp
+*.temp
+*.cache
+
+# PHP / local tooling
+vendor/
+.phpunit.result.cache
+.php-cs-fixer.cache
+
+# Local DB dumps that may contain private data (keep the committed sample)
+*.sql.gz
+!Database/logintest.sql

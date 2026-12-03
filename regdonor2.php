@@ -242,7 +242,7 @@ li a:hover {
       <label for="cpsw"><b>Confirm Password</b></label>
       <input type="password" placeholder="Enter Password Again" name="cpsw" required>
         
-      <button type="submit" <a href="regdoner2.php">Register</a></button>
+      <button type="submit">Register</button>
       
     </div>
 

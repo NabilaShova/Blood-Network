@@ -127,7 +127,7 @@ if(empty($_SESSION['usrname']) && empty($_SESSION['password'])){
       <textarea class="form-control" rows="1" id="contact" name="contact"></textarea>
       <label for="feedback" style="color: black;">Feedback:</label>
       <textarea class="form-control" rows="2" id="feedback" name="feedback"></textarea>
-      <button type="submit" <a href="donor.php">Submit</a></button>
+      <button type="submit">Submit</button>
     </div>
   </form>
 </div>

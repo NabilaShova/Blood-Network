@@ -1,7 +1,8 @@
 <?php
-$conn = mysql_connect("localhost", "root", "", "logintest");
-
-if(!$conn){
-	die("Connection Failed: ".mysqli_connect_error());
-}
+/**
+ * Legacy / unused. Uses removed mysql_* API (PHP 7+).
+ * Live scripts use mysqli_connect(...) directly instead.
+ * Kept for historical reference only — do not include this file.
+ */
+$conn = null;
 ?>

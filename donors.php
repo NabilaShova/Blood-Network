@@ -254,7 +254,7 @@ span.psw {
       <input type="password" placeholder="Enter Password Again" name="cpass" required> 
 
         
-      <button type="submit" <a href="#">Register</a></button>
+      <button type="submit">Register</button>
       
     </div>
 

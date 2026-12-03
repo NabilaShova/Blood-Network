@@ -197,7 +197,7 @@ li a:hover {
       <label for="psw"><b>Password</b></label>
       <input type="password" placeholder="Enter Password" name="psw" required>
         
-      <button type="submit" <a href="#">Login</a></button>
+      <button type="submit">Login</button>
       <label>
         <input type="checkbox" checked="checked" name="remember"> Remember me
       </label>
@@ -224,7 +224,7 @@ window.onclick = function(event) {
 
 <div id="id01" class="modal">
   
-  <form class="modal-content animate" action="/blood/adddonor.php" method="POST">
+  <form class="modal-content animate" action="adddonor.php" method="POST">
     <div class="imgcontainer">
       <span onclick="document.getElementById('id01').style.display='none'" class="close" title="Close Modal">&times;</span>
       <img src="img_avatar2.svg" alt="LgImg" class="avatar">
@@ -265,7 +265,7 @@ window.onclick = function(event) {
       <label for="cpsw"><b>Confirm Password</b></label>
       <input type="password" placeholder="Enter Password Again" name="cpsw" required>-->
         
-      <button type="submit" <a href="#">Register</a></button>
+      <button type="submit">Register</button>
       
     </div>
 

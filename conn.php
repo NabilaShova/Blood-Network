@@ -1,4 +1,8 @@
 <?php
+/**
+ * Legacy connection smoke-test script (not included by app pages).
+ * Prefer aligning mysqli credentials in the role scripts, or use config.example.php.
+ */
 $servername = "localhost";
 $username = "root";
 $password = "";

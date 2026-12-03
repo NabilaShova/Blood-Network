@@ -133,7 +133,7 @@ if(empty($_SESSION['username'])){
       <textarea class="form-control" rows="2" id="subject" name="subject"></textarea>
       <label for="post" style="color: black;">Post:</label>
       <textarea class="form-control" rows="5" id="post" name="post"></textarea>
-      <button type="submit" <a href="BDN.php">Submit</a></button>
+      <button type="submit">Submit</button>
     </div>
   </form>
 </div>
