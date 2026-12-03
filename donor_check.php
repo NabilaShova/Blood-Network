@@ -46,7 +46,7 @@ $qry="SELECT * FROM donor WHERE uname='$usrname' AND psw='".md5($_POST['psw'])."
 			$_SESSION['SESS_MEMBER_ID'] = $member['id'];
 			$_SESSION['SESS_FIRST_NAME'] = $member['uname'];
 			$_SESSION['SESS_LAST_NAME'] = $member['psw'];
-            $_SESSION["username"] = $username;
+            $_SESSION["username"] = $usrname;
             $_SESSION["logged"] = true;
 			session_write_close();
 			header('location: donor.php');
