@@ -87,7 +87,7 @@ These exist so recruiters/reviewers can try the flows locally. **Do not reuse th
 
 Other seeded rows use different MD5 hashes; easiest path for a known password is to **sign up a new member** or **register a new donor**.
 
-`databaseANDtable` is a plain-text sketch of the original CREATE TABLE statements (informational; prefer the SQL dump).
+`database-and-table.txt` is a plain-text sketch of the original CREATE TABLE statements (informational; prefer the SQL dump).
 
 ## Project layout (high level)
 
@@ -95,6 +95,7 @@ Other seeded rows use different MD5 hashes; easiest path for a known password is
 index.php / administration.php   Entry UIs (member/donor vs admin)
 *_check.php / signup.php / add*.php   Auth and write endpoints
 test.php / donor.php / admin.php      Role homes after login
+contact.php / donor_contact.php / admin_contact.php   Role contact pages
 Database/logintest.sql                Sample DB
 config.example.php                    DB settings template (no secrets)
 conn.php / dbh.php                    Legacy/unused connection experiments (see WIP)
@@ -109,6 +110,7 @@ conn.php / dbh.php                    Legacy/unused connection experiments (see 
 - **No real-time messaging** (by design of the original project).
 - **Leftover file:** `project_perform_insert.php` targets a different database (`srbd2`) and is **not** part of Blood-Network flows — treat as accidental leftover.
 - **Alternate/legacy scripts:** `login.php` / `donor_login.php` compare plaintext passwords (will not match MD5 sample data); the working paths are `member_check.php` and `donor_check.php`. `login.html` / `BDN.html` / `fake.php` are unused or demo stubs.
+- **Contact links:** social “Contact” actions on the contact pages are plain links (invalid nested `<button><a>` markup was cleaned up).
 - **Security note:** sample dump includes fictional contact details for demo personas; seeded passwords are weak and for local demos only.
 
 ## What a recruiter should take away

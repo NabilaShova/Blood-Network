@@ -136,7 +136,7 @@
     <a href="https://www.facebook.com/nabila.shova" target="_blank"><i class="fa fa-facebook"></i></a>
      <a href="https://plus.google.com/u/0/+NabilaShova" target="_blank"><i class="fa fa-google-plus"></i></a> 
  </div>
-      <p><button type="button" <a href="https://www.facebook.com/nabila.shova">Contact</a></button></p>
+      <p><a class="btn btn-default" href="https://www.facebook.com/nabila.shova" target="_blank" rel="noopener noreferrer">Contact</a></p>
   </div>
       
   <div class="card1">   
@@ -150,7 +150,7 @@
     <a href="https://www.facebook.com/rifat.hossain.313" target="_blank"><i class="fa fa-facebook"></i></a>
      <a href="https://plus.google.com/u/0/101980070453912591904" target="_blank"><i class="fa fa-google-plus"></i></a> 
  </div>
-      <p><button type="button" <a href="https://www.facebook.com/rifat.hossain.313">Contact</a></button></p>
+      <p><a class="btn btn-default" href="https://www.facebook.com/rifat.hossain.313" target="_blank" rel="noopener noreferrer">Contact</a></p>
 </div>
       
 </div>
