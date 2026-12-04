@@ -77,7 +77,7 @@ Then open `http://localhost:8080/index.php`.
 
 ### Demo logins (local sample data only)
 
-These exist so recruiters/reviewers can try the flows locally. **Do not reuse them anywhere public or production.**
+These exist so reviewers can try the flows locally. **Do not reuse them anywhere public or production.**
 
 | Role | How to open | Credentials |
 | --- | --- | --- |
@@ -112,7 +112,3 @@ conn.php / dbh.php                    Legacy/unused connection experiments (see 
 - **Alternate/legacy scripts:** `login.php` / `donor_login.php` compare plaintext passwords (will not match MD5 sample data); the working paths are `member_check.php` and `donor_check.php`. `login.html` / `BDN.html` / `fake.php` are unused or demo stubs.
 - **Contact links:** social “Contact” actions on the contact pages are plain links (invalid nested `<button><a>` markup was cleaned up).
 - **Security note:** sample dump includes fictional contact details for demo personas; seeded passwords are weak and for local demos only.
-
-## What a recruiter should take away
-
-This repo shows early **full-stack web** work: multi-role auth flows, CRUD against MySQL, and a domain-specific UI for blood donation networking. It is **not** a data-science or modern security showcase. Prefer newer projects on the profile for production engineering or analytics depth.
